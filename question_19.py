@@ -1,4 +1,4 @@
-from collections import namedtuple, deque, Counter, defaultdict, ChainMap
+from collections import ChainMap, Counter, defaultdict, deque, namedtuple
 
 employee = namedtuple("employee", ["name", "age"])
 emp = employee("Sushant", 19)
