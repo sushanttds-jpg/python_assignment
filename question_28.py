@@ -9,8 +9,14 @@ match operator:
     case '*':
         print(f"Result: {num1 * num2}")
     case '/':
-        print(f"Result: {num1 / num2}") if num2 != 0 else print("Cannot divide by zero!")
+        if num2 != 0:
+            print(f"Result: {num1 / num2}")
+        else:
+            print("Cannot divide by zero!")
     case '%':
-        print(f"Result: {num1 % num2}")
+        if num2 != 0:
+            print(f"Result: {num1 % num2}")
+        else:
+            print("Cannot take a remainder by zero!")
     case _:
         print("Invalid operator!")
