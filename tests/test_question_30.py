@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import question_30 as q  # noqa: E402
+import question_30 as q
 
 
 def quiet(fn, *args):
