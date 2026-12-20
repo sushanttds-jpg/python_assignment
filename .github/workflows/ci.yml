@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ruff==0.17.6
+      - name: Lint with Ruff
+        run: ruff check .
+      - name: Every script at least compiles
+        run: python -m compileall -q .
+      - name: Run tests
+        run: python -m unittest discover tests -v
