@@ -1,7 +1,7 @@
 """Write a python program to find the gpa according to the criteria implemented in Data Science
 (BDS) using logical and operators."""
 calc = float(input("Enter your Gpa in calculus : "))
-algebra = float(input("Enter your Gpa in algebrara : "))
+algebra = float(input("Enter your Gpa in algebra : "))
 pyth = float(input("Enter your Gpa in python programming: "))
 Database = float(input("Enter your Gpa in data base: "))
 stats = float(input("Enter your Gpa  in statistics: "))
