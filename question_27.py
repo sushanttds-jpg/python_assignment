@@ -15,5 +15,5 @@ elif d == 0:
     print(f"One Real Root: {root1:.2f}")
 else:
     real_part = -b / (2*a)
-    imaginary_part = math.sqrt(-d) / (2*a)
+    imaginary_part = math.sqrt(-d) / abs(2*a)  # abs: a negative a printed "+ -2.00j"
     print(f"Imaginary Roots: {real_part:.2f} + {imaginary_part:.2f}j and {real_part:.2f} - {imaginary_part:.2f}j")
