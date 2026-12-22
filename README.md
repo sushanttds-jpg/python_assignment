@@ -1,7 +1,20 @@
-# python_assignment
-Lab assignment of Data Science , Sem 2
+# Python Lab Assignment (BDS, Semester 2)
 
-****The questions are Listed below***
+[![CI](https://github.com/sushanttds-jpg/python_assignment/actions/workflows/ci.yml/badge.svg)](https://github.com/sushanttds-jpg/python_assignment/actions)
+
+My solutions to 31 Python lab questions for the Bachelor of Data Science at Tribhuvan University. Python 3.10 or newer, no other packages.
+
+```bash
+python question_23.py                # run any question on its own
+python -m unittest discover tests    # tests for Q26 and Q30
+```
+
+- `question_N.py` answers question N below. Question 21 is in `bds-semester2-practicals/`, next to the output screenshots.
+- Question 30 has two versions: a plain loop in `bds-semester2-practicals/`, and `question_30.py` with for-else and while-else.
+- `removal_of_string.py` is an extra: it removes a chosen character from a string.
+
+## Questions
+
 1. Write a python script and do the following commands in order to perform the following
 commands in bash console:
 pwd, ls, cd, touch, python, mkdir, rm, etc.
