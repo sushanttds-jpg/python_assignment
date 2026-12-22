@@ -12,5 +12,5 @@ else:
     discount_pct = 0.02
 discount_amount = purchased_amount * discount_pct
 final_price = purchased_amount - discount_amount
-print(f"Discount: {discount_pct * 100}% (Rs. {discount_amount})")
-print(f"Final Amount to Pay: Rs. {final_price}")
+print(f"Discount: {discount_pct:.0%} (Rs. {discount_amount:.2f})")
+print(f"Final Amount to Pay: Rs. {final_price:.2f}")
