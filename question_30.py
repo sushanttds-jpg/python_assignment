@@ -1,14 +1,12 @@
-# Q30: S = 1 + x + 2x^2 - 3x^3 + 4x^4 - 5x^5 ... n*x^n (signs alternate from the x^2 term)
-# Part 1 uses for-else, part 2 uses while-else.
+# Q30: S = 1 + x - 2x^2 + 3x^3 - 4x^4 + 5x^5 ... n*x^n (odd powers added, even powers subtracted)
+# Same series as bds-semester2-practicals/question_30.py, written with for-else and while-else.
 
 
 def term(k, x):
-    """k-th term: 1 for k=0, x for k=1, then (-1)^k * k * x^k."""
+    """k-th term: 1 for k=0, then k * x^k with a minus sign on even powers."""
     if k == 0:
         return 1
-    if k == 1:
-        return x
-    return (-1) ** k * k * x**k
+    return k * x**k if k % 2 else -k * x**k
 
 
 LIMIT = 1e12  # stop early if the running sum gets absurdly large

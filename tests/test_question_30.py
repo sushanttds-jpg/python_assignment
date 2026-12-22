@@ -16,11 +16,11 @@ def quiet(fn, *args):
 
 class TestSeries(unittest.TestCase):
     def test_terms(self):
-        self.assertEqual([q.term(k, 2) for k in range(5)], [1, 2, 8, -24, 64])
+        self.assertEqual([q.term(k, 2) for k in range(5)], [1, 2, -8, 24, -64])
 
     def test_hand_checked_sum(self):
-        # 1 + 2 + 8 - 24 + 64
-        self.assertEqual(quiet(q.sum_for_else, 2, 4)[0], 51)
+        # 1 + 2 - 8 + 24 - 64, the same answer as bds-semester2-practicals/thirty.png
+        self.assertEqual(quiet(q.sum_for_else, 2, 4)[0], -45)
 
     def test_both_loops_agree(self):
         for x in (0, 1, -1, 0.5, 3):

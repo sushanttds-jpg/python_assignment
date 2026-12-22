@@ -61,6 +61,6 @@ of 125000.
 operators.
 29. Program to implement the use of break and continue in real world programs.
 30. Program to calculate and print the summation of
-    S = 1 + x + 2x^2 - 3x^3 + 4x^4 - 5x^5 ... + (-1)^n * n * x^n
+    S = 1 + x - 2x^2 + 3x^3 - 4x^4 + 5x^5 ... n x^n
     using for-else and while-else loops.
 31. Program to implement the walrus operator.(Write a meaningful program to solve real problems)
