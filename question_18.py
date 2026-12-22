@@ -21,4 +21,4 @@ for student in sorted_students:
     print(f"Roll: {student['roll_number']}, Name: {student['name']}, Percentage: {student['percentage']}%")
 total_students = len(students)
 class_average = total_class_percentage / total_students
-print(f"\nAverage Class Percentage: {class_average}%")
+print(f"\nAverage Class Percentage: {class_average:.2f}%")
