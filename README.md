@@ -6,12 +6,12 @@ My solutions to 31 Python lab questions for the Bachelor of Data Science at Trib
 
 ```bash
 python question_23.py                # run any question on its own
-python -m unittest discover tests    # tests for Q26 and Q30
+python -m unittest discover tests    # tests for Q23, Q26, Q30 and removal_of_string
 ```
 
 - `question_N.py` answers question N below. Question 21 is in `bds-semester2-practicals/`, next to the output screenshots.
 - Question 30 has two versions: a plain loop in `bds-semester2-practicals/`, and `question_30.py` with for-else and while-else.
-- `removal_of_string.py` is an extra: it removes a chosen character from a string.
+- `removal_of_string.py` is an extra: it removes a chosen letter or word from a string.
 
 ## Questions
 

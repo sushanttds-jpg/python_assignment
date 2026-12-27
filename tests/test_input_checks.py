@@ -27,5 +27,13 @@ class TestBmi(unittest.TestCase):
                 self.assertNotIn("BMI", result.stdout)
 
 
+class TestRemoval(unittest.TestCase):
+    def test_removes_a_letter_everywhere(self):
+        self.assertIn("result :cbbge", run("removal_of_string.py", "cabbage", "a").stdout)
+
+    def test_removes_a_whole_word(self):
+        self.assertIn("result :cbage", run("removal_of_string.py", "cabbage", "ab").stdout)
+
+
 if __name__ == "__main__":
     unittest.main()
